@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.apk
+*.pem
+*.der
+*.jks
+*.keystore
+.signing/
+dist/
